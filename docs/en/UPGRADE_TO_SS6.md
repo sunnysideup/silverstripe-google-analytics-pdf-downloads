@@ -8,8 +8,8 @@ Update your `composer.json` to require the following versions:
 
 ```json
 "require": {
-    "silverstripe/framework": "^6.0",
-    "silverstripe/admin": "^3.0"
+    "silverstripe/framework": "^6.3.10",
+    "silverstripe/admin": "^3"
 }
 ```
 
