@@ -1,0 +1,13 @@
+diff --git a/composer.json b/composer.json
+index 01fd168..d5931ab 100644
+--- a/composer.json
++++ b/composer.json
+@@ -29,7 +29,7 @@
+   "bin": [],
+   "authors": [
+     {
+-      "name": "Siôn Madden",
++      "name": "Si\u00f4n Madden",
+       "email": "sion@sunnysideup.co.nz",
+       "role": "lead developer"
+     },
