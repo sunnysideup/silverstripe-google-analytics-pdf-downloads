@@ -8,7 +8,9 @@
 [![License](https://poser.pugx.org/sunnysideup/google-analytics-pdf-downloads/license)](https://packagist.org/packages/sunnysideup/google-analytics-pdf-downloads)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/google-analytics-pdf-downloads/d/monthly)](https://packagist.org/packages/sunnysideup/google-analytics-pdf-downloads)
 
-## Documentation
+## TL;DR
+
+Tracks direct PDF downloads in Google Analytics: PDF requests are routed through a small page that pushes a `pdf_load` event to the data layer (Google Tag Manager) and then serves the file.
 
 This module is not compatible with other modules that overwrite the assets/.htaccess file.
 
@@ -21,8 +23,6 @@ Sunnysideup\GAPDFDownloads\PDFDownloadController:
   analytics_code: 'G-0000000'
 ```
 
--   [Developer Docs](docs/en/INDEX.md)
--   [User Guide](docs/en/userguide.md)
 -   [API Docs](http://docs.ssmods.com/sunnysideup/google-analytics-pdf-downloads/classes.xhtml)
 
 ## Requirements
